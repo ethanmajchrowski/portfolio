@@ -5,6 +5,13 @@
   font-style:normal;
 }
 
+.space-grotesk-subtitle {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style:normal;
+}
+
 .space-grotesk-body {
   font-family: "Space Grotesk", sans-serif;
   font-optical-sizing: auto;

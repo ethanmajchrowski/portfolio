@@ -2,7 +2,7 @@
 
 #header_container {
   display: flex;
-  margin: -1rem -1rem;
+  /* margin: -1rem -1rem; */
   /* padding: -5rem 0.8rem; */
   background-color: var(--clr_surface);
   align-items: center;
@@ -34,20 +34,22 @@
 #intro {
   padding: 0 1rem;
   background-color: var(--clr_surface);
-
-  margin: 2rem 0rem;
-
-  border-color: var(--clr_text);
+  
+  margin: 1rem 0rem;
+  
+  /* border-color: var(--clr_text);
   border-width: 0.2rem;
-  border-style: solid;
-  padding: 0 1rem;
+  border-style: solid; */
+  padding: 1rem 1rem;
   background-color: var(--clr_surface);
-  
-  margin: 2rem 0rem;
-  
-  border-color: var(--clr_text);
-  border-width: 0.2rem;
-  border-style: solid;
+}
+
+#intro-school{
+  font-size:2rem;
+}
+#intro-degree {
+  font-size:1.5rem;
+  color:var(--clr_accent);
 }
 
 #body {
