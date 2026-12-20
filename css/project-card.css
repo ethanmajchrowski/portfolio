@@ -1,6 +1,6 @@
 .project-card {
   --card-border: 0.2rem;
-  --corner-size: 1rem;
+  --corner-size: 0.6rem;
   display: block; /* Required so <a> behaves like a <div> */
   position: relative;
   box-sizing: border-box;
