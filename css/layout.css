@@ -63,6 +63,13 @@
   margin-bottom: 2rem;
 }
 
+#about_me {
+  background-color: var(--clr_surface);
+  
+  margin: 1rem 0rem;
+  padding: 1rem 1rem;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
