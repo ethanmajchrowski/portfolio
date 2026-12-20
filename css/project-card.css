@@ -48,11 +48,11 @@
 }
 
 /* Triggers when hovering anywhere on the card */
-.project-card:hover .hover-img {
+.project-card:is(:hover, :focus-visible) .hover-img {
   opacity: 1;
 }
 
-.project-card:hover .card-title {
+.project-card:is(:hover, :focus-visible) .card-title {
   color: var(--clr_accent);
 }
 
@@ -91,3 +91,25 @@
   font-size: 1.2rem;
   color: var(--clr_text);
 }
+
+#grid_cards .project-card {
+  margin: 0;
+  background: var(--clr_surface);
+}
+
+#grid_cards .card-overlay {
+  position: static;
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.25rem;
+}
+
+#grid_cards .card-title {
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+
+#grid_cards .card-tag {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+

@@ -54,5 +54,15 @@
   padding: 0.1rem 0.1rem;
 }
 
+#grid_cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
 
-
+@media (max-width: 48rem) {
+  #grid_cards {
+    grid-template-columns: 1fr;
+  }
+}
