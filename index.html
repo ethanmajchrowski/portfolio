@@ -3,11 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Site</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Ethan Majchrowski</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 </head>
+
+
 <body>
-  <h1>Hello, GitHub Pages</h1>
-  <script src="script.js"></script>
+  <div id="header_container">
+    <div id="header_name">
+      <p class="space-grotesk-title">ETHAN MAJCHROWSKI</p>
+    </div>
+    <div id="header_links">
+      <a href="#body">
+        <p class="space-grotesk-body">PROJECTS</p>
+      </a>
+      <br>
+      <p class="space-grotesk-body">ABOUT</p>
+      <br>
+      <p class="space-grotesk-body">CONTACT</p>
+    </div>
+  </div>
+  <div id="intro">
+    <p class="space-grotesk-body">Intro para</p>
+  </div>
+  <div id="body">
+    
+    <a href="project-1.html" class="project-card">
+      <div class="image-swap">
+        <img src="assets/media/exploded_wireframe_white.svg" alt="Project 1 wireframe" class="base-img">
+        <img src="assets/media/exploded_wireframe_orange.svg" alt="" class="hover-img" aria-hidden="true">
+      </div>
+
+      <div class="card-overlay">
+        <div class="overlay-left">
+          <h2 class="card-title space-grotesk-title">THRUST VECTOR MODEL ROCKET</h2>
+          <p class="card-subtitle">PERSONAL PROJECT</p>
+        </div>
+
+        <div class="overlay-right">
+          <span class="card-tag geist-mono-tag">CAD  ▫  DESIGN  ▫  VALIDATION</span>
+          <br>
+          <span class="card-tag space-grotesk-body">Actively stabilized mid-power rocket with custom-built hardware, electronics, and software.</span>
+        </div>
+      </div>
+    </a>
+
+    <div id="grid_cards">
+      <p class="space-grotesk-body">project cards</p>
+    </div>
+  </div>
+  <div id="footer">
+    <p class="space-grotesk-body">contact info</p>
+  </div>
 </body>
+
 </html>

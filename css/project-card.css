@@ -1,0 +1,75 @@
+.project-card {
+  display: block; /* Required so <a> behaves like a <div> */
+  position: relative;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 2rem 0;
+  border: 0.2rem solid var(--clr_text);
+  text-decoration: none; /* Removes default link underline */
+  color: inherit;
+}
+
+/* Self-contained image swap wrapper */
+.image-swap {
+  position: relative;
+  width: 100%;
+}
+
+.image-swap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.image-swap .hover-img {
+  position: absolute;
+  inset: 0; /* Automatically stretches to match .base-img's exact edges */
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+/* Triggers when hovering anywhere on the card */
+.project-card:hover .hover-img {
+  opacity: 1;
+}
+
+.project-card:hover .card-title {
+  color: var(--clr_accent);
+}
+
+/* Bottom-left and bottom-right text overlay */
+.card-overlay {
+  position: absolute;
+  inset: 1rem;
+  padding: 1.5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.overlay-right {
+  text-align: right;
+}
+
+
+.card-title {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--clr_text);
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
+
+.card-subtitle {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.95rem;
+  color: var(--clr_accent);
+}
+
+.card-tag {
+  font-size: 1.2rem;
+  color: var(--clr_text);
+}

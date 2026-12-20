@@ -1,0 +1,6 @@
+
+Media & Engineering Embed Standards
+• 3D Models: Embed .glb files using <model-viewer> with camera-controls, auto-rotate, shadow-intensity="1", and explicit container dimensions (width and height or aspect-ratio) so layout shift does not occur.
+• Videos: Use <video autoplay loop muted playsinline> with .mp4 sources instead of .gif files.
+• Plots: Prefer crisp .svg files inside <figure> tags with <figcaption> for static charts, or lightweight CDN plots fed by local .json/.csv files for interactive data.
+• Binary Files: Never attempt to create, edit, or inspect binary files inside /assets/. Reference only the exact filenames provided by the user.
