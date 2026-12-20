@@ -112,7 +112,9 @@
 
 #grid_cards .card-overlay {
   position: static;
-  display: grid;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: baseline;
   gap: 0.5rem;
   padding: 1.25rem;
 }
@@ -121,7 +123,12 @@
   font-size: clamp(1.35rem, 2.5vw, 2rem);
 }
 
+#grid_cards .card-subtitle {
+  margin: 0;
+}
+
 #grid_cards .card-tag {
+  flex-basis: 100%;
   font-size: 1rem;
   line-height: 1.5;
 }
