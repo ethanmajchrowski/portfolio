@@ -93,8 +93,21 @@
 }
 
 #grid_cards .project-card {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  max-height: var(--small-card-max-height);
   margin: 0;
   background: var(--clr_surface);
+}
+
+#grid_cards .image-swap {
+  overflow: hidden;
+}
+
+#grid_cards .image-swap img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 #grid_cards .card-overlay {

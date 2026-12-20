@@ -1,4 +1,5 @@
 :root {
+  --small-card-max-height: 30rem;
   --clr_base: #101214;
   --clr_surface: #1C1F23;
   --clr_border: #41464A;
