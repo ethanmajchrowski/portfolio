@@ -1,14 +1,14 @@
 /* div {  border: 1px solid #ffffff; } */
+
 #header_container {
   display: flex;
-  margin: 0rem;
-  padding: -5rem 0.8rem;
+  margin: -1rem -1rem;
+  /* padding: -5rem 0.8rem; */
   background-color: var(--clr_surface);
   align-items: center;
-
-  border-color: var(--clr_text);
-  border-width: 0.2rem;
-  border-style: solid;
+  
+  box-sizing: border-box;
+  width:100%;
 }
 
 #header_name {
@@ -18,6 +18,13 @@
   padding: 0rem 1rem;
   margin: 0; /* Overrides the browser's default 1em (64px) <p> margin */
 }
+#header_subtitle {
+  font-size: 2rem;
+  padding: 0rem 0.4rem;
+  margin-top: 1rem;
+  color: var(--clr_accent);
+}
+
 #header_links {
   flex-shrink: 0;
   padding: 0 1rem;
