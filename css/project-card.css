@@ -1,12 +1,30 @@
 .project-card {
+  --card-border: 0.2rem;
+  --corner-size: 1rem;
   display: block; /* Required so <a> behaves like a <div> */
   position: relative;
   box-sizing: border-box;
   padding: 0;
   margin: 2rem 0;
-  border: 0.2rem solid var(--clr_text);
+  border: var(--card-border) solid var(--clr_text);
   text-decoration: none; /* Removes default link underline */
   color: inherit;
+}
+
+/* Center each square on the intersection of two border edges. */
+.project-card::after {
+  --square: linear-gradient(var(--clr_text) 0 0);
+  content: "";
+  position: absolute;
+  inset: calc((var(--corner-size) + var(--card-border)) / -2);
+  background:
+    var(--square) top left,
+    var(--square) top right,
+    var(--square) bottom left,
+    var(--square) bottom right;
+  background-size: var(--corner-size) var(--corner-size);
+  background-repeat: no-repeat;
+  pointer-events: none;
 }
 
 /* Self-contained image swap wrapper */
